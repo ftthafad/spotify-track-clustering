@@ -1,0 +1,7 @@
+klaster,nama_playlist,ciri_menonjol,jumlah_lagu,persen_lagu
+0,Banyak ucapan/rap · Mudah diajak berdansa,speechiness +1.55 (kuat); danceability +0.85,1463,14.63
+1,Energik · Keras · Elektronik,energy +0.95; loudness +0.83; acousticness -0.77; danceability -0.68; tempo +0.65; liveness +0.59; speechiness +0.51,1871,18.71
+2,Pelan · Tenang · Instrumental,loudness -1.70 (kuat); energy -1.61 (kuat); instrumentalness +1.58 (kuat); acousticness +1.46 (kuat); danceability -1.12 (kuat); valence -1.05 (kuat); tempo -0.62,919,9.19
+3,Tenang · Akustik · Minim ucapan,energy -0.93; acousticness +0.93; speechiness -0.71; instrumentalness -0.53; loudness -0.50,2039,20.39
+4,Ceria · Mudah diajak berdansa · Minim ucapan,valence +0.83; danceability +0.56; speechiness -0.52; instrumentalness -0.51,2494,24.94
+5,Instrumental · Durasi panjang · Elektronik,instrumentalness +1.65 (kuat); duration_ms +0.80; acousticness -0.71,1214,12.14

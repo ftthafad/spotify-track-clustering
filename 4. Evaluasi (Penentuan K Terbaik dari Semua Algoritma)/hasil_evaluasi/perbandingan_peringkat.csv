@@ -1,0 +1,4 @@
+algoritma,rata_peringkat_K2,rata_peringkat_K6,rata_peringkat_K10,rata_peringkat_total,peringkat_akhir
+K-Means,1.0000,1.0000,1.0000,1.0000,1
+Hierarchical,2.0000,2.0000,2.0000,2.0000,2
+GMM,3.0000,3.0000,3.0000,3.0000,3

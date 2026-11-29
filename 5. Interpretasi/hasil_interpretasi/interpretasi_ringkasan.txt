@@ -1,0 +1,46 @@
+INTERPRETASI KLASTER (K=6, 10000 lagu)
+============================================================
+
+Klaster 0: Banyak ucapan/rap · Mudah diajak berdansa
+  Ukuran      : 1463 lagu (14.6%)
+  Ciri        : speechiness +1.55 (kuat); danceability +0.85
+  Nilai asli  : energy=0.65, danceability=0.71, valence=0.60, acousticness=0.33, tempo=117 BPM, durasi=3.2 menit
+
+Klaster 1: Energik · Keras · Elektronik
+  Ukuran      : 1871 lagu (18.7%)
+  Ciri        : energy +0.95; loudness +0.83; acousticness -0.77; danceability -0.68; tempo +0.65; liveness +0.59; speechiness +0.51
+  Nilai asli  : energy=0.88, danceability=0.44, valence=0.39, acousticness=0.07, tempo=142 BPM, durasi=3.7 menit
+
+Klaster 2: Pelan · Tenang · Instrumental
+  Ukuran      : 919 lagu (9.2%)
+  Ciri        : loudness -1.70 (kuat); energy -1.61 (kuat); instrumentalness +1.58 (kuat); acousticness +1.46 (kuat); danceability -1.12 (kuat); valence -1.05 (kuat); tempo -0.62
+  Nilai asli  : energy=0.22, danceability=0.36, valence=0.19, acousticness=0.82, tempo=103 BPM, durasi=3.6 menit
+
+Klaster 3: Tenang · Akustik · Minim ucapan
+  Ukuran      : 2039 lagu (20.4%)
+  Ciri        : energy -0.93; acousticness +0.93; speechiness -0.71; instrumentalness -0.53; loudness -0.50
+  Nilai asli  : energy=0.40, danceability=0.52, valence=0.41, acousticness=0.64, tempo=115 BPM, durasi=3.8 menit
+
+Klaster 4: Ceria · Mudah diajak berdansa · Minim ucapan
+  Ukuran      : 2494 lagu (24.9%)
+  Ciri        : valence +0.83; danceability +0.56; speechiness -0.52; instrumentalness -0.51
+  Nilai asli  : energy=0.74, danceability=0.66, valence=0.69, acousticness=0.20, tempo=120 BPM, durasi=3.7 menit
+
+Klaster 5: Instrumental · Durasi panjang · Elektronik
+  Ukuran      : 1214 lagu (12.1%)
+  Ciri        : instrumentalness +1.65 (kuat); duration_ms +0.80; acousticness -0.71
+  Nilai asli  : energy=0.75, danceability=0.61, valence=0.36, acousticness=0.09, tempo=127 BPM, durasi=5.2 menit
+
+UJI KEWAJARAN
+------------------------------------------------------------
+[LOLOS] Semua nama klaster berbeda
+[LOLOS] Tiap klaster punya minimal satu ciri menonjol
+[LOLOS] Tidak ada pasangan klaster dengan jarak profil < 1.0
+Pasangan klaster paling mirip: K0 dan K4 (jarak profil 2.26)
+
+CATATAN BATAS
+------------------------------------------------------------
+Silhouette klaster ini 0.143: klaster saling tumpang tindih pada ruang fitur,
+sehingga satu lagu bisa cocok di lebih dari satu playlist. Nama klaster menggambarkan
+kecenderungan rata-rata, bukan batas tegas. Nilai z = selisih terhadap rata-rata semua
+lagu dalam satuan simpangan baku (data sudah Yeo-Johnson + z-score).

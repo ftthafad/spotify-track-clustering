@@ -1,0 +1,2 @@
+algoritma,parameter,jumlah_klaster,jumlah_noise,persen_noise,silhouette,davies_bouldin,calinski_harabasz,ukuran_klaster,catatan
+DBSCAN,"eps=1.4, min_samples=20, metric=euclidean",2,2547,25.470000,0.120548,3.247488,675.087759,"{-1: 2547, 0: 7045, 1: 408}",Metrik menyertakan noise sebagai klaster -1; tidak diperingkat bersama 3 algoritma lain
