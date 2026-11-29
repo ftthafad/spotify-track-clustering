@@ -1,0 +1,9 @@
+# Pustaka yang dibutuhkan untuk menjalankan seluruh alur penelitian.
+# Versi di bawah adalah versi yang digunakan saat penelitian (Python 3.10+).
+# File .joblib (pipeline dan model) paling aman dimuat dengan scikit-learn 1.9.x.
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.9,<2.0
+matplotlib>=3.8
+joblib>=1.4
